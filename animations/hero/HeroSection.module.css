@@ -1,0 +1,19 @@
+.hero {
+  display: grid; grid-template-columns: 1fr 1.25fr; align-items: center; gap: 3rem;
+  max-width: 1200px; margin: 0 auto; padding: 4rem 1.5rem;
+}
+.title { font-size: clamp(2.2rem, 4.5vw, 3.6rem); line-height: 1.1; color: #16485A; margin: 0 0 1rem; }
+.text { font-size: 1.125rem; line-height: 1.6; color: #4A6570; max-width: 46ch; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
+.primary, .secondary { padding: .85rem 1.5rem; border-radius: 10px; font-weight: 600; text-decoration: none; border: 2px solid #16485A; }
+.primary { background: #16485A; color: #fff; }
+.secondary { color: #16485A; }
+
+@media (max-width: 860px) {
+  .hero { grid-template-columns: 1fr; gap: 2rem; padding: 2.5rem 1rem; }
+}
+@media (prefers-color-scheme: dark) {
+  .title { color: #E3EFF2; }
+  .text { color: #B5CBD2; }
+  .secondary { color: #E3EFF2; border-color: #E3EFF2; }
+}
