@@ -5,18 +5,18 @@ import CareScene from "../animations/section3/CareScene";
 import SiteHeader from "../components/SiteHeader";
 
 const services = [
-  { icon: "doctor", title: "Doctor on-call visits", description: "Medical attention and follow-up in the comfort of home.", image: "photo-1559839734-2b71ea197ec2", category: "Doctor visits" },
-  { icon: "nursing", title: "Nursing care at home", description: "Skilled, compassionate support for recovery and everyday care.", image: "photo-1576765608866-5b51046452f4", category: "Nursing care" },
-  { icon: "nursing", title: "12 / 24-hour nursing staff", description: "Arrange nursing support for the hours your family needs.", image: "photo-1576765608866-5b51046452f4", category: "Flexible support" },
-  { icon: "care", title: "Caretaker / GDA", description: "A helping hand with daily routines, comfort, and companionship.", image: "photo-1581578731548-c64695cc6952", category: "Personal support" },
-  { icon: "care", title: "Old-age care at home", description: "Respectful day-to-day support and companionship for older adults.", image: "photo-1516627145497-ae6968895b74", category: "Senior care" },
-  { icon: "baby", title: "Baby care at home", description: "Thoughtful support for little ones and new parents.", image: "photo-1516627145497-ae6968895b74", category: "Baby care" },
-  { icon: "therapy", title: "Physiotherapy", description: "Personalized movement and recovery support at home.", image: "photo-1571019613454-1cb2f99b2d8b", category: "Rehabilitation" },
-  { icon: "equipment", title: "Medical equipment rent & sale", description: "Medical equipment options for rent or purchase, based on your needs.", image: "photo-1584982751601-97dcc096659c", category: "Equipment" },
-  { icon: "diagnostics", title: "Diagnostics", description: "Convenient diagnostic services coordinated for home care.", image: "photo-1579684385127-1ef15d508118", category: "Health checks" },
-  { icon: "blood", title: "Blood tests", description: "Arrange sample collection and testing without leaving home.", image: "photo-1615461066841-6116e61058f4", category: "Lab tests" },
-  { icon: "ambulance", title: "Ambulance service", description: "Get in touch with our team to arrange transport support.", image: "photo-1587745416684-8dc33a8c94", category: "Transport support" },
-  { icon: "icu", title: "ICU staff and care at home", description: "Discuss specialized home-care support with our team.", image: "photo-1584515933487-779824d29309", category: "Specialized care" },
+  { icon: "doctor", title: "Doctor on-call visits", description: "Medical attention and follow-up in the comfort of home.", image: "/doctor_on_call_visit.jpg", category: "Doctor visits" },
+  { icon: "nursing", title: "Nursing care at home", description: "Skilled, compassionate support for recovery and everyday care.", image: "/nursing_care_at_home.jpg", category: "Nursing care" },
+  { icon: "nursing", title: "12 / 24-hour nursing staff", description: "Arrange nursing support for the hours your family needs.", image: "/nursing_staff.png", category: "Flexible support" },
+  { icon: "care", title: "Caretaker / GDA", description: "A helping hand with daily routines, comfort, and companionship.", image: "/care_taker-gda.webp", category: "Personal support" },
+  { icon: "care", title: "Old-age care at home", description: "Respectful day-to-day support and companionship for older adults.", image: "/old_age_care_at_home.png", category: "Senior care" },
+  { icon: "baby", title: "Baby care at home", description: "Thoughtful support for little ones and new parents.", image: "/newborn-baby-care-at-home-jaipur.webp", category: "Baby care" },
+  { icon: "therapy", title: "Physiotherapy", description: "Personalized movement and recovery support at home.", image: "/home-physiotherapy.webp", category: "Rehabilitation" },
+  { icon: "equipment", title: "Medical equipment rent & sale", description: "Medical equipment options for rent or purchase, based on your needs.", image: "/Medical-Mobility-Equipment-Collection-1024x576.webp", category: "Equipment" },
+  { icon: "diagnostics", title: "Diagnostics", description: "Convenient diagnostic services coordinated for home care.", image: "/diagnostic.jfif", category: "Health checks" },
+  { icon: "blood", title: "Blood tests", description: "Arrange sample collection and testing without leaving home.", image: "/Blood-Test.webp", category: "Lab tests" },
+  { icon: "ambulance", title: "Ambulance service", description: "Get in touch with our team to arrange transport support.", image: "/ambulance_service.jpg", category: "Transport support" },
+  { icon: "icu", title: "ICU staff and care at home", description: "Discuss specialized home-care support with our team.", image: "/icu_staff.jfif", category: "Specialized care" },
 ] as const;
 
 const equipmentItems = [
@@ -59,6 +59,33 @@ const equipmentItems = [
     name: "Commode Chairs",
     description: "Convenient bedside seating options for everyday care.",
     image: "photo-1516549655169-df83a0774514",
+  },
+] as const;
+
+const galleryItems = [
+  {
+    label: "Nursing care at home",
+    image: "photo-1576765608866-5b51046452f4",
+  },
+  {
+    label: "Doctor visits",
+    image: "photo-1559839734-2b71ea197ec2",
+  },
+  {
+    label: "Caregiver support",
+    image: "photo-1581578731548-c64695cc6952",
+  },
+  {
+    label: "Support for older adults",
+    image: "photo-1511632765486-a01980e01a18",
+  },
+  {
+    label: "Recovery and wellbeing",
+    image: "photo-1571019613454-1cb2f99b2d8b",
+  },
+  {
+    label: "Care for every family",
+    image: "photo-1584515933487-779824d29309",
   },
 ] as const;
 
@@ -163,7 +190,7 @@ export default function Home() {
                     className="service-image"
                     href="tel:+919602219998"
                     style={{
-                      backgroundImage: `linear-gradient(180deg, rgb(13 44 43 / 8%) 0%, rgb(13 44 43 / 12%) 32%, rgb(13 44 43 / 88%) 100%), url("https://images.unsplash.com/${service.image}?auto=format&fit=crop&w=800&q=80")`,
+                      backgroundImage: `linear-gradient(180deg, rgb(13 44 43 / 8%) 0%, rgb(13 44 43 / 12%) 32%, rgb(13 44 43 / 88%) 100%), url("${service.image}")`,
                     }}
                     aria-label={`Call to ask about ${service.title}`}
                   >
@@ -228,67 +255,51 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="blogs-section section-shell" id="blogs">
-          <div className="section-heading reveal">
-            <div>
-              <p className="eyebrow"><span /> Helpful notes for families</p>
-              <h2>Care starts with<br /><span>feeling informed.</span></h2>
-            </div>
-            <p className="section-intro">
-              Short, thoughtful reads to help make care at home feel a little simpler.
-            </p>
+        <section className="gallery-section section-shell" aria-labelledby="gallery-title">
+          <div className="gallery-heading reveal">
+            <h2 id="gallery-title">Our Nursing Home Care <span>Gallery</span></h2>
           </div>
-          <div className="blogs-grid">
-            <article className="blog-card reveal">
-              <span className="blog-label">At-home care</span>
-              <h3>Making space for care at home</h3>
-              <p>A few small ways to create a calmer, more comfortable space for support and recovery.</p>
-            </article>
-            <article className="blog-card reveal">
-              <span className="blog-label">Family support</span>
-              <h3>When a loved one needs extra help</h3>
-              <p>How to start a caring conversation and explore the support that may suit your family.</p>
-            </article>
-            <article className="blog-card reveal">
-              <span className="blog-label">Everyday wellbeing</span>
-              <h3>Care that includes the whole family</h3>
-              <p>Simple ways families can stay connected while a loved one receives care at home.</p>
-            </article>
+          <div className="gallery-grid">
+            {galleryItems.map((item) => (
+              <div
+                className="gallery-tile reveal"
+                key={item.label}
+                role="img"
+                aria-label={item.label}
+              >
+                <span
+                  className="gallery-photo"
+                  aria-hidden="true"
+                  style={{
+                    backgroundImage: `url("https://images.unsplash.com/${item.image}?auto=format&fit=crop&w=900&q=80")`,
+                  }}
+                />
+              </div>
+            ))}
           </div>
         </section>
 
         <section className="director-section section-shell" aria-labelledby="director-title">
-          <div className="director-card reveal">
-            <div className="director-portrait" aria-hidden="true">
-              <svg viewBox="0 0 420 420" fill="none">
-                <rect width="420" height="420" rx="28" fill="#DDF0ED" />
-                <circle cx="210" cy="190" r="146" fill="#C8E5E0" />
-                <circle cx="326" cy="91" r="35" fill="#EAF7F5" />
-                <path d="M75 420c5-94 52-148 135-148s130 54 135 148H75Z" fill="#277F7B" />
-                <path d="M172 265v-42h76v42c0 20-17 36-38 36s-38-16-38-36Z" fill="#D99E7A" />
-                <path d="M135 175c0-58 30-96 75-96s75 38 75 96v32c0 48-31 82-75 82s-75-34-75-82v-32Z" fill="#E7B18C" />
-                <path d="M133 174c-4-68 29-110 81-110 49 0 77 39 73 99-21-1-42-13-60-33-18 24-48 39-94 44Z" fill="#304E4B" />
-                <path d="M157 181c13-7 26-7 38 0m31 0c13-7 26-7 38 0" stroke="#304E4B" strokeWidth="7" strokeLinecap="round" />
-                <path d="M183 224c16 14 38 14 54 0" stroke="#9A5B4C" strokeWidth="5" strokeLinecap="round" />
-                <path d="m173 296 37 36 37-36" fill="#fff" />
-                <path d="m172 296 38 37-25 30-43-53 30-14Zm76 0-38 37 25 30 43-53-30-14Z" fill="#EAF7F5" />
-                <path d="M203 333h14l13 87h-40l13-87Z" fill="#1F6F6B" />
-                <circle cx="210" cy="352" r="7" fill="#B6DDDA" />
-                <circle cx="210" cy="382" r="7" fill="#B6DDDA" />
-                <path d="M93 121h25m-12-12v25" stroke="#4AA39A" strokeWidth="4" strokeLinecap="round" />
-                <circle cx="327" cy="264" r="7" fill="#4AA39A" />
-              </svg>
-              <span className="director-experience"><strong>3</strong><span>years of<br />experience</span></span>
+          <div className="director-layout reveal">
+            <div className="director-portrait">
+              <Image
+                src="/director.png"
+                alt="Vijendra Gurjar, Director of Best Nursing Home Care"
+                width={294}
+                height={392}
+                sizes="(max-width: 640px) 280px, (max-width: 900px) 35vw, 340px"
+                className="director-photo"
+              />
             </div>
             <div className="director-copy">
-              <p className="eyebrow"><span /> A message from our director</p>
-              <h2 id="director-title">Care built around<br /><span>people and family.</span></h2>
-              <p className="director-name">Vijendra Gurjar</p>
+              <p className="eyebrow"><span /> Our Director</p>
+              <h2 id="director-title">Vijendra Gurjar</h2>
               <p className="director-role">Director, Best Nursing Home Care</p>
+              <p className="director-experience"><strong>3 years</strong> of experience in home-care services</p>
               <p className="director-message">
-                With 3 years of experience in home-care services, Vijendra is committed
-                to helping families find thoughtful, dependable support. His focus is
-                on making care at home feel more personal, respectful, and reassuring.
+                Vijendra works with families to understand their needs and connect
+                them with dependable care at home. His approach is grounded in
+                respect, clear communication, and thoughtful support.
               </p>
             </div>
           </div>
@@ -337,6 +348,37 @@ export default function Home() {
           </div>
         </section>
       </main>
+
+      <nav className="floating-actions" aria-label="Quick links">
+        <a
+          className="floating-action floating-whatsapp"
+          href="https://wa.me/919602219998"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Chat with us on WhatsApp"
+          title="WhatsApp"
+        >
+          <svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true">
+            <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3 18.6-68-4.4-7C48.4 323.7 38 289.7 38 254.2 38 152.6 120.7 70 222.3 70c49.3 0 95.7 19.2 130.6 54.1 34.9 34.9 57.2 81.3 57.1 130.6 0 101.6-85.5 184-186.1 184zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8s-14.3 18-17.6 21.7c-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7s-12.5-30.1-17.1-41.2c-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2s-9.7 1.9-14.8 6.9c-5.1 5.5-19.4 18.9-19.4 46.1 0 27.2 19.9 53.5 22.6 57.2 2.8 3.7 39.1 59.7 94.8 83.7 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.4-5-3.8-10.6-6.6z" />
+          </svg>
+        </a>
+        <a
+          className="floating-action floating-location"
+          href="https://maps.google.com/?q=Shop+No.+3+AMRC+Hospital+Kiran+Path+Mansarovar+Jaipur"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Open our location in Google Maps"
+          title="Location"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 1.5A8.5 8.5 0 0 0 3.5 10c0 5.2 8.5 12.5 8.5 12.5S20.5 15.2 20.5 10A8.5 8.5 0 0 0 12 1.5Z" fill="#4285F4" />
+            <path d="M12 1.5A8.5 8.5 0 0 0 3.5 10H12V1.5Z" fill="#EA4335" />
+            <path d="M12 1.5A8.5 8.5 0 0 1 20.5 10H12V1.5Z" fill="#FBBC04" />
+            <path d="M3.5 10c0 5.2 8.5 12.5 8.5 12.5V10H3.5Z" fill="#34A853" />
+            <circle cx="12" cy="10" r="3.1" fill="white" />
+          </svg>
+        </a>
+      </nav>
 
       <footer className="site-footer">
         <div className="footer-inner">

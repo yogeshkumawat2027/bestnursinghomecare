@@ -665,16 +665,20 @@ p {
 
 .equipment-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 18px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
 }
 
 .equipment-card {
+  display: grid;
+  grid-template-columns: minmax(150px, 38%) minmax(0, 62%);
+  min-height: 166px;
+  padding: 10px;
   overflow: hidden;
   border: 1px solid rgb(39 149 146 / 14%);
-  border-radius: 16px;
+  border-radius: 20px;
   background: #fff;
-  box-shadow: 0 8px 26px rgb(27 67 61 / 6%);
+  box-shadow: 0 10px 30px rgb(27 67 61 / 8%);
   transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease;
 }
 
@@ -685,14 +689,18 @@ p {
 }
 
 .equipment-image {
-  min-height: 195px;
+  min-height: 146px;
+  border-radius: 14px;
   background-color: #e5f1ef;
   background-position: center;
   background-size: cover;
 }
 
 .equipment-card-copy {
-  padding: 18px 19px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 14px 18px 14px 20px;
 }
 
 .equipment-card h3 {
@@ -710,53 +718,55 @@ p {
   line-height: 1.65;
 }
 
-.blogs-section {
-  padding-block: 92px 96px;
+.gallery-section {
+  padding-block: 10px 88px;
 }
 
-.blogs-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
+.gallery-heading {
+  margin-bottom: 30px;
+  text-align: center;
 }
 
-.blog-card {
-  min-height: 180px;
-  padding: 24px;
-  border: 1px solid var(--line);
-  background: white;
-  transition: border-color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
-}
-
-.blog-card:hover {
-  transform: translateY(-3px);
-  border-color: rgb(39 149 146 / 35%);
-  box-shadow: 0 12px 30px rgb(30 77 75 / 7%);
-}
-
-.blog-label {
-  display: inline-block;
-  margin-bottom: 16px;
-  color: var(--green-dark);
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 0.07em;
-  text-transform: uppercase;
-}
-
-.blog-card h3 {
-  margin-bottom: 9px;
+.gallery-heading h2 {
+  margin: 0;
   color: var(--green-deep);
-  font-family: inherit;
-  font-size: 19px;
-  font-weight: 600;
+  font-size: clamp(30px, 4vw, 46px);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  line-height: 1.1;
 }
 
-.blog-card p {
-  margin-bottom: 0;
-  color: var(--muted);
-  font-size: 11px;
-  line-height: 1.7;
+.gallery-heading h2 span {
+  color: var(--green);
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.gallery-tile {
+  position: relative;
+  min-width: 0;
+  min-height: 230px;
+  overflow: hidden;
+  border-radius: 14px;
+  background: #dcece8;
+  isolation: isolate;
+}
+
+.gallery-photo {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background-position: center;
+  background-size: cover;
+  transition: transform 400ms ease;
+}
+
+.gallery-tile:hover .gallery-photo {
+  transform: scale(1.05);
 }
 
 .contact-card {
@@ -891,104 +901,125 @@ p {
 }
 
 .director-section {
-  padding-block: 10px 82px;
+  padding-block: 18px 82px;
 }
 
-.director-card {
+.director-layout {
   display: grid;
-  grid-template-columns: 0.85fr 1.15fr;
+  grid-template-columns: minmax(260px, 0.8fr) 1.2fr;
   align-items: center;
-  gap: clamp(34px, 6vw, 76px);
-  padding: clamp(26px, 5vw, 56px);
-  border: 1px solid rgb(39 149 146 / 14%);
-  border-radius: 24px;
-  background:
-    radial-gradient(circle at 0% 100%, rgb(39 149 146 / 8%), transparent 36%),
-    #f8fcfc;
+  gap: clamp(36px, 7vw, 88px);
 }
 
 .director-portrait {
-  position: relative;
   width: 100%;
-  max-width: 340px;
+  max-width: 350px;
   justify-self: center;
 }
 
-.director-portrait > svg {
+.director-photo {
   display: block;
   width: 100%;
   height: auto;
-  overflow: hidden;
-  border: 7px solid #fff;
-  border-radius: 28px;
-  box-shadow: 0 16px 38px rgb(31 79 71 / 13%);
-}
-
-.director-experience {
-  position: absolute;
-  right: -18px;
-  bottom: 22px;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 11px 16px;
-  border: 1px solid rgb(39 149 146 / 15%);
-  border-radius: 16px;
-  background: #fff;
-  color: var(--green-deep);
-  box-shadow: 0 10px 28px rgb(31 79 71 / 13%);
-}
-
-.director-experience strong {
-  color: var(--green);
-  font-size: 30px;
-  line-height: 1;
-}
-
-.director-experience span {
-  font-size: 11px;
-  font-weight: 700;
-  line-height: 1.35;
+  border-radius: 8px;
+  object-fit: cover;
 }
 
 .director-copy .eyebrow {
-  margin-bottom: 14px;
+  margin-bottom: 12px;
 }
 
 .director-copy h2 {
-  margin-bottom: 22px;
+  margin-bottom: 7px;
   color: var(--green-deep);
-  font-size: clamp(36px, 4vw, 50px);
+  font-size: clamp(36px, 4.5vw, 54px);
   font-weight: 800;
   letter-spacing: -0.05em;
-  line-height: 1.05;
-}
-
-.director-copy h2 span {
-  color: var(--green);
-}
-
-.director-name {
-  margin-bottom: 4px;
-  color: var(--green-deep);
-  font-size: 20px;
-  font-weight: 800;
-  letter-spacing: -0.02em;
+  line-height: 1.08;
 }
 
 .director-role {
-  margin-bottom: 15px;
-  color: var(--green-dark);
-  font-size: 12px;
+  margin-bottom: 20px;
+  color: var(--muted);
+  font-size: 14px;
   font-weight: 700;
+}
+
+.director-experience {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 14px;
+  padding: 8px 11px;
+  border-left: 3px solid var(--green);
+  background: #eef8fc;
+  color: var(--green-deep);
+  font-size: 12px;
+}
+
+.director-experience strong {
+  color: var(--green-dark);
+  font-size: 13px;
 }
 
 .director-message {
   max-width: 520px;
   margin: 0;
   color: var(--muted);
-  font-size: 14px;
-  line-height: 1.8;
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.floating-actions {
+  position: fixed;
+  right: 22px;
+  bottom: calc(22px + env(safe-area-inset-bottom));
+  z-index: 8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.floating-action {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgb(255 255 255 / 85%);
+  border-radius: 50%;
+  box-shadow: 0 8px 22px rgb(31 79 71 / 22%);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.floating-action:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgb(31 79 71 / 28%);
+}
+
+.floating-action:focus-visible {
+  outline: 3px solid rgb(39 149 146 / 40%);
+  outline-offset: 3px;
+}
+
+.floating-whatsapp {
+  background: #25d366;
+  color: #fff;
+}
+
+.floating-location {
+  border-color: #e6eeee;
+  background: #fff;
+}
+
+.floating-whatsapp svg {
+  width: 29px;
+  height: 29px;
+}
+
+.floating-location svg {
+  width: 31px;
+  height: 31px;
 }
 
 .site-footer {
@@ -1118,6 +1149,10 @@ p {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .about-inner {
     grid-template-columns: 0.9fr 1.1fr;
     gap: 28px;
@@ -1133,14 +1168,9 @@ p {
     padding-left: 16px;
   }
 
-  .director-card {
-    grid-template-columns: 0.9fr 1.1fr;
-    gap: 30px;
-    padding: 30px;
-  }
-
-  .director-experience {
-    right: -10px;
+  .director-layout {
+    grid-template-columns: minmax(220px, 0.9fr) 1.1fr;
+    gap: 32px;
   }
 }
 
@@ -1153,6 +1183,27 @@ p {
   .header-inner,
   .footer-inner {
     width: calc(100% - 40px);
+  }
+
+  .floating-actions {
+    right: 12px;
+    bottom: calc(14px + env(safe-area-inset-bottom));
+    gap: 10px;
+  }
+
+  .floating-action {
+    width: 44px;
+    height: 44px;
+  }
+
+  .floating-whatsapp svg {
+    width: 27px;
+    height: 27px;
+  }
+
+  .floating-location svg {
+    width: 29px;
+    height: 29px;
   }
 
   .site-header {
@@ -1388,10 +1439,6 @@ p {
     padding-block: 24px 64px;
   }
 
-  .blogs-section {
-    padding-block: 65px 68px;
-  }
-
   .equipment-section {
     padding-block: 60px 66px;
   }
@@ -1402,25 +1449,32 @@ p {
   }
 
   .equipment-image {
-    min-height: 210px;
+    min-height: 150px;
   }
 
   .equipment-card-copy {
-    padding: 17px 18px 19px;
+    padding: 16px;
   }
 
   .equipment-heading {
     margin-bottom: 25px;
   }
 
-  .blogs-grid {
-    grid-template-columns: 1fr;
-    gap: 11px;
+  .gallery-section {
+    padding-block: 0 60px;
   }
 
-  .blog-card {
-    min-height: 0;
-    padding: 20px;
+  .gallery-heading {
+    margin-bottom: 21px;
+  }
+
+  .gallery-grid {
+    gap: 10px;
+  }
+
+  .gallery-tile {
+    min-height: 150px;
+    border-radius: 11px;
   }
 
   .section-heading {
@@ -1524,21 +1578,13 @@ p {
     padding-block: 0 58px;
   }
 
-  .director-card {
+  .director-layout {
     grid-template-columns: 1fr;
-    gap: 27px;
-    padding: 22px;
-    border-radius: 20px;
+    gap: 24px;
   }
 
   .director-portrait {
     width: min(100%, 280px);
-  }
-
-  .director-experience {
-    right: -9px;
-    bottom: 16px;
-    padding: 9px 13px;
   }
 
   .director-copy h2 {
