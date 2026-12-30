@@ -300,32 +300,6 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="director-section section-shell" aria-labelledby="director-title">
-          <div className="director-layout reveal">
-            <div className="director-portrait">
-              <Image
-                src="/director.png"
-                alt="Vijendra Gurjar, Director of Best Nursing Home Care"
-                width={294}
-                height={392}
-                sizes="(max-width: 640px) 280px, (max-width: 900px) 35vw, 340px"
-                className="director-photo"
-              />
-            </div>
-            <div className="director-copy">
-              <p className="eyebrow"><span /> Our Director</p>
-              <h2 id="director-title">Vijendra Gurjar</h2>
-              <p className="director-role">Director, Best Nursing Home Care</p>
-              <p className="director-experience"><strong>3 years</strong> of experience in home-care services</p>
-              <p className="director-message">
-                Vijendra works with families to understand their needs and connect
-                them with dependable care at home. His approach is grounded in
-                respect, clear communication, and thoughtful support.
-              </p>
-            </div>
-          </div>
-        </section>
-
         <section className="contact-section section-shell" id="contact">
           <div className="contact-card reveal">
             <div className="contact-copy">
