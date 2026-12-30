@@ -1,0 +1,20 @@
+.scene { display: block; width: 100%; height: auto; }
+
+/* Every animation here loops forever */
+.ecg { stroke-dasharray: 100; animation: ecg 2.5s linear infinite; }
+.tick { stroke-dasharray: 100; animation: tick 4s ease infinite both; }
+.cuff { transform-box: fill-box; transform-origin: center; animation: squeeze 3s ease-in-out infinite; }
+.blink { animation: blink 1.5s ease-in-out infinite; }
+.bob { animation: bob 2.4s ease-in-out infinite; }
+.lean { animation: lean 4s ease-in-out infinite; }
+
+@keyframes ecg { from { stroke-dashoffset: 100; } to { stroke-dashoffset: -100; } }
+@keyframes tick { 0% { stroke-dashoffset: 100; opacity: 0; } 20%, 85% { stroke-dashoffset: 0; opacity: 1; } 100% { opacity: 0; } }
+@keyframes squeeze { 50% { transform: scale(1.14); } }
+@keyframes blink { 50% { opacity: .35; } }
+@keyframes bob { 50% { transform: translateY(-6px); } }
+@keyframes lean { 50% { transform: translateX(-4px); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .scene * { animation: none !important; }
+}

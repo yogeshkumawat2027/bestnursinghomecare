@@ -554,6 +554,243 @@ p {
   line-height: 1.55;
 }
 
+.services-page-intro {
+  padding-block: 36px 16px;
+  text-align: center;
+}
+
+.services-page {
+  background: #eef8fc;
+}
+
+.services-page-intro .eyebrow {
+  justify-content: center;
+}
+
+.services-page-intro h1 {
+  margin: 0 0 14px;
+  color: var(--green-deep);
+  font-size: clamp(42px, 6vw, 72px);
+  font-weight: 800;
+  letter-spacing: -0.06em;
+  line-height: 1;
+}
+
+.services-page-intro > p:last-child {
+  max-width: 540px;
+  margin: 0 auto;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.locality-highlight {
+  font-weight: 800;
+}
+
+.service-detail {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+  align-items: center;
+  gap: clamp(32px, 7vw, 88px);
+  min-height: 440px;
+  padding-block: 52px;
+  scroll-margin-top: 16px;
+}
+
+.service-detail:first-child {
+  padding-top: 18px;
+}
+
+.service-detail-reverse .service-detail-visual {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.service-detail-reverse .service-detail-copy {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.service-detail-visual {
+  position: relative;
+  min-height: 330px;
+  overflow: hidden;
+  border-radius: 26px;
+  background: var(--mint);
+  box-shadow: 0 22px 50px rgb(27 67 61 / 12%);
+}
+
+.service-detail-visual.service-detail-animation {
+  min-height: 0;
+  overflow: visible;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.service-detail-doctor-animation {
+  aspect-ratio: 676 / 403;
+}
+
+.service-detail-nursing-animation,
+.service-detail-clock-animation,
+.service-detail-caretaker-animation,
+.service-detail-old-age-animation,
+.service-detail-baby-animation,
+.service-detail-physio-animation,
+.service-detail-equipment-animation,
+.service-detail-diagnostics-animation,
+.service-detail-blood-test-animation,
+.service-detail-ambulance-animation,
+.service-detail-icu-animation {
+  aspect-ratio: 624 / 412;
+}
+
+.service-detail-copy h2 {
+  margin: 0 0 16px;
+  color: var(--green-deep);
+  font-size: clamp(34px, 4vw, 50px);
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  line-height: 1.08;
+}
+
+.service-detail-copy > p:not(.eyebrow) {
+  max-width: 440px;
+  margin: 0 0 18px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.service-detail-highlights {
+  display: grid;
+  gap: 11px;
+  margin: 0 0 25px;
+  padding: 0;
+  list-style: none;
+}
+
+.service-detail-highlights li {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.service-detail-highlights li::before {
+  width: 7px;
+  height: 7px;
+  flex: 0 0 auto;
+  margin-top: 7px;
+  border-radius: 50%;
+  background: var(--green);
+  content: "";
+}
+
+.service-detail-copy .button {
+  width: fit-content;
+}
+
+.services-page-contact {
+  padding-block: 64px;
+  background: var(--mint-soft);
+}
+
+.services-page-contact-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 48px;
+  padding: clamp(30px, 5vw, 58px);
+  overflow: hidden;
+  border: 1px solid rgb(39 149 146 / 14%);
+  border-radius: 26px;
+  background:
+    radial-gradient(circle at 100% 0%, rgb(39 149 146 / 12%), transparent 34%),
+    linear-gradient(125deg, #fff 0%, #f0f9f7 100%);
+  box-shadow: 0 18px 48px rgb(27 67 61 / 8%);
+}
+
+.services-page-contact-copy {
+  max-width: 620px;
+}
+
+.services-page-contact-copy h2 {
+  margin: 0 0 12px;
+  color: var(--green-deep);
+  font-size: clamp(28px, 4vw, 42px);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1.12;
+}
+
+.services-page-contact-copy p {
+  max-width: 500px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.services-page-contact-actions {
+  display: grid;
+  gap: 12px;
+  min-width: 220px;
+}
+
+.services-page-call {
+  justify-content: space-between;
+  border-radius: 9px;
+  font-size: 14px;
+}
+
+.services-page-call svg,
+.services-page-home-link svg {
+  width: 18px;
+  height: 18px;
+}
+
+.services-page-home-link {
+  min-height: 46px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 0 16px;
+  border: 1px solid rgb(37 78 77 / 20%);
+  border-radius: 9px;
+  color: var(--green-deep);
+  font-size: 13px;
+  font-weight: 700;
+  transition: background-color 180ms ease, border-color 180ms ease;
+}
+
+.services-page-home-link:hover {
+  border-color: rgb(39 149 146 / 40%);
+  background: #fff;
+}
+
+@media (max-width: 760px) {
+  .services-page-contact {
+    padding-block: 44px;
+  }
+
+  .services-page-contact-card {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 28px 24px;
+    border-radius: 20px;
+  }
+
+  .services-page-contact-actions {
+    min-width: 0;
+  }
+}
+
 .about-section {
   overflow: hidden;
   border-bottom: 1px solid var(--line);
@@ -1171,6 +1408,66 @@ p {
   .director-layout {
     grid-template-columns: minmax(220px, 0.9fr) 1.1fr;
     gap: 32px;
+  }
+}
+
+@media (max-width: 760px) {
+  .services-page-intro {
+    padding-block: 30px 12px;
+  }
+
+  .services-page-intro h1 {
+    font-size: clamp(36px, 9vw, 48px);
+  }
+
+  .services-page-intro > p:last-child {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .service-detail {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    min-height: 0;
+    padding-block: 28px;
+  }
+
+  .service-detail:first-child {
+    padding-top: 14px;
+  }
+
+  .service-detail-reverse .service-detail-visual,
+  .service-detail-reverse .service-detail-copy {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .service-detail-visual {
+    min-height: min(72vw, 330px);
+    border-radius: 20px;
+  }
+
+  .service-detail-copy h2 {
+    margin-bottom: 12px;
+    font-size: clamp(29px, 7.5vw, 36px);
+    letter-spacing: -0.04em;
+  }
+
+  .service-detail-copy > p:not(.eyebrow) {
+    margin-bottom: 14px;
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .service-detail-highlights {
+    gap: 8px;
+    margin-bottom: 0;
+  }
+
+  .service-detail-highlights li {
+    gap: 9px;
+    font-size: 13px;
+    line-height: 1.55;
   }
 }
 

@@ -1,0 +1,20 @@
+.scene { display: block; width: 100%; height: auto; }
+
+/* Every animation here loops forever */
+.fill { transform-box: fill-box; transform-origin: bottom; animation: fill 4s ease-in-out infinite both; }
+.beat { animation: beat 1.4s ease-in-out infinite; }
+.ring { animation: ring 1.4s ease-out infinite; }
+.scan { animation: scan 3s ease-in-out infinite alternate; }
+.light { animation: blink 1.6s ease-in-out infinite; }
+.bob { animation: bob 3s ease-in-out infinite; }
+
+@keyframes fill { 0% { transform: scaleY(.05); } 60%, 85% { transform: scaleY(1); } 100% { transform: scaleY(.05); } }
+@keyframes beat { 50% { transform: scale(1.12); } }
+@keyframes ring { from { opacity: .7; } to { opacity: 0; transform: scale(1.6); } }
+@keyframes scan { to { transform: translateY(115px); } }
+@keyframes blink { 50% { opacity: .25; } }
+@keyframes bob { 50% { transform: translateY(-8px); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .scene * { animation: none !important; }
+}

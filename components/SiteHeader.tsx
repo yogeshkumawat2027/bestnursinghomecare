@@ -5,8 +5,8 @@ import { useRef, useState } from "react";
 import logo from "../assets/logo/BNHC_logo.png";
 
 const links = [
-  { href: "#services", label: "Services" },
-  { href: "#about", label: "About Us" },
+  { href: "/#services", label: "Services" },
+  { href: "/#about", label: "About Us" },
 ];
 
 function WhatsAppIcon() {
@@ -29,7 +29,7 @@ export default function SiteHeader() {
     <header className="site-header">
       <div className="header-inner">
         <div className="brand">
-          <a className="brand-home" href="#home" aria-label="Best Nursing Home Care home">
+          <a className="brand-home" href="/#home" aria-label="Best Nursing Home Care home">
             <Image src={logo} alt="" width={42} height={42} priority />
             <span className="brand-name">
               <span className="brand-title">BEST NURSING HOME CARE</span>

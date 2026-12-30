@@ -1,0 +1,22 @@
+.scene { display: block; width: 100%; height: auto; }
+
+/* Every animation here loops forever */
+.leg { transform-origin: 250px 285px; animation: leg 4s ease-in-out infinite; }
+.arm { animation: arm 4s ease-in-out infinite; }
+.hand { animation: hand 4s ease-in-out infinite; }
+.ring { stroke-dasharray: 100; animation: ring 4s linear infinite; }
+.breathe { animation: breathe 4s ease-in-out infinite; }
+.beat { animation: beat 1s ease infinite; }
+.sun { animation: sun 6s ease-in-out infinite alternate; }
+
+@keyframes leg { 50% { transform: rotate(-60deg); } }
+@keyframes arm { 50% { transform: scaleX(.545); } }
+@keyframes hand { 50% { transform: translate(72px, -55px); } }
+@keyframes ring { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+@keyframes breathe { 50% { transform: translateY(-2px); } }
+@keyframes beat { 30% { transform: scale(1.2); } 60% { transform: scale(1); } }
+@keyframes sun { to { transform: translateY(16px); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .scene * { animation: none !important; }
+}

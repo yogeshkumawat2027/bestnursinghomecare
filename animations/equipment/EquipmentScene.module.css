@@ -1,0 +1,20 @@
+.scene { display: block; width: 100%; height: auto; }
+
+/* Every animation here loops forever */
+.float { animation: float 4s ease-in-out infinite; }
+.tag { animation: float 2s ease-in-out infinite; }
+.blink { animation: blink 1.6s ease-in-out infinite; }
+.road { animation: road 1s linear infinite; }
+.van { animation: drive 8s linear infinite; }
+.wheel { transform-box: fill-box; transform-origin: center; animation: spin 1s linear infinite; }
+
+@keyframes float { 50% { transform: translateY(-9px); } }
+@keyframes blink { 50% { opacity: .2; } }
+@keyframes road { to { stroke-dashoffset: 52; } }
+@keyframes drive { from { transform: translateX(-200px); } to { transform: translateX(640px); } }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .scene * { animation: none !important; }
+  .van { transform: translateX(220px); }
+}

@@ -1,0 +1,28 @@
+.scene { display: block; width: 100%; height: auto; }
+
+.fade { animation: fade .9s ease var(--d) both; }
+.rise { animation: rise .8s ease-out var(--d) both; }
+.drop { animation: drop .9s ease-out var(--d) both; }
+.fromLeft { animation: left 1.2s ease-out var(--d) both; }
+.fromRight { animation: right .9s ease-out var(--d) both; }
+
+.wheel { transform-box: fill-box; transform-origin: center; animation: roll 1.2s ease-out .7s both; }
+.assist { animation: assist 4s ease-in-out 2.2s infinite; }
+.beat, .ring { transform-box: fill-box; transform-origin: center; }
+.beat { animation: beat 1.4s ease infinite; }
+.ring { animation: ring 2s ease-out infinite; }
+
+@keyframes fade { from { opacity: 0; } }
+@keyframes rise { from { opacity: 0; transform: translateY(30px); } }
+@keyframes drop { from { opacity: 0; transform: translateY(-30px); } }
+@keyframes left { from { opacity: 0; transform: translateX(-140px); } }
+@keyframes right { from { opacity: 0; transform: translateX(60px); } }
+@keyframes roll { from { transform: rotate(-260deg); } }
+@keyframes assist { 50% { transform: translate(-5px, -8px); } }
+@keyframes beat { 25% { transform: scale(1.2); } 50% { transform: scale(1); } }
+@keyframes ring { from { opacity: .5; } to { opacity: 0; transform: scale(1.8); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .scene * { animation: none !important; }
+  .ring { opacity: 0; }
+}

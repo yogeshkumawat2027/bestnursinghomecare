@@ -1,0 +1,21 @@
+.scene { display: block; width: 100%; height: auto; }
+
+/* Every animation here loops forever */
+.city { animation: city 12s linear infinite; }
+.road { animation: road .5s linear infinite; }
+.wheel { transform-box: fill-box; transform-origin: center; animation: spin .8s linear infinite; }
+.bounce { animation: bounce .6s ease-in-out infinite; }
+.speed { animation: speed .9s ease-out infinite; }
+.lightRed, .lightBlue { animation: flash 1s ease-in-out infinite; }
+.lightBlue { animation-delay: -.5s; }
+
+@keyframes city { to { transform: translateX(-624px); } }
+@keyframes road { to { stroke-dashoffset: 52; } }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes bounce { 50% { transform: translateY(-3px); } }
+@keyframes speed { from { opacity: 1; transform: translateX(20px); } to { opacity: 0; transform: translateX(-30px); } }
+@keyframes flash { 50% { opacity: .3; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .scene * { animation: none !important; }
+}

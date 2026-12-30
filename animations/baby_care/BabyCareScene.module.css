@@ -1,0 +1,15 @@
+.scene { display: block; width: 100%; height: auto; }
+
+.sway { transform-box: fill-box; transform-origin: bottom center; animation: sway 3.5s ease-in-out infinite alternate; }
+.cradle { transform-origin: 370px 230px; animation: cradle 3.5s ease-in-out infinite alternate; }
+.mobile { transform-origin: 120px 0; animation: swing 4s ease-in-out infinite alternate; }
+.zzz { opacity: 0; animation: float 3s ease-out infinite; }
+
+@keyframes sway { from { transform: rotate(-1.5deg); } to { transform: rotate(1.5deg); } }
+@keyframes cradle { from { transform: rotate(-3deg); } to { transform: rotate(3deg); } }
+@keyframes swing { from { transform: rotate(-7deg); } to { transform: rotate(7deg); } }
+@keyframes float { 30% { opacity: 1; } to { opacity: 0; transform: translate(-14px, -35px); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .scene * { animation: none !important; }
+}

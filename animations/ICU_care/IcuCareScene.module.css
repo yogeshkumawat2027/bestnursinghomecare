@@ -1,0 +1,18 @@
+.scene { display: block; width: 100%; height: auto; }
+
+/* Every animation here loops forever */
+.trace { stroke-dasharray: 100; animation: trace 3s linear infinite; }
+.air { animation: air 2s linear infinite; }
+.blink { animation: blink 1.6s ease-in-out infinite; }
+.breathe { transform-box: fill-box; transform-origin: bottom; animation: breathe 4s ease-in-out infinite; }
+.check { animation: check 5s ease-in-out infinite; }
+
+@keyframes trace { from { stroke-dashoffset: 100; } to { stroke-dashoffset: -100; } }
+@keyframes air { to { stroke-dashoffset: -28; } }
+@keyframes blink { 50% { opacity: .25; } }
+@keyframes breathe { 50% { transform: scaleY(1.08); } }
+@keyframes check { 50% { transform: translateX(-6px); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .scene * { animation: none !important; }
+}

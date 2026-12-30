@@ -1,0 +1,23 @@
+.scene { display: block; width: 100%; height: auto; }
+
+.night { opacity: 0; animation: night 12s ease-in-out infinite; }
+.day { animation: sun 12s ease-in-out infinite; }
+.twinkle { animation: twinkle 1.5s ease-in-out infinite alternate; }
+.hour, .minute { transform-origin: 312px 85px; }
+.hour { animation: spin 12s linear infinite; }
+.minute { animation: spin 3s linear infinite; }
+.ecg { stroke-dasharray: 100; animation: ecg 2.4s linear infinite; }
+.breathe { transform-box: fill-box; transform-origin: bottom; animation: breathe 4s ease-in-out infinite; }
+.check { animation: check 4s ease-in-out infinite; }
+
+@keyframes night { 0%, 35% { opacity: 0; } 50%, 85% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes sun { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(70px); opacity: 0; } }
+@keyframes twinkle { to { opacity: .3; } }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes ecg { from { stroke-dashoffset: 100; } to { stroke-dashoffset: -100; } }
+@keyframes breathe { 50% { transform: scaleY(1.07); } }
+@keyframes check { 50% { transform: translateX(-6px); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .scene * { animation: none !important; }
+}
