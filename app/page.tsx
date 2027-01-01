@@ -4,6 +4,9 @@ import CareScene from "../animations/section3/CareScene";
 import SiteHeader from "../components/SiteHeader";
 import { services } from "./services-data";
 
+const businessMapUrl =
+  "https://www.google.com/maps/place/Best+Nursing+Home+Care/@26.8678863,75.7583929,17z/data=!3m1!1e1!4m6!3m5!1s0x396db5f8315b6a07:0xf3401599f90f15ca!8m2!3d26.8678863!4d75.7583929";
+
 const equipmentItems = [
   {
     name: "ICU Bed",
@@ -300,12 +303,30 @@ export default function Home() {
         </section>
 
         <section className="contact-section section-shell" id="contact">
-          <div className="contact-card reveal">
+          <div className="contact-card home-contact-card reveal">
             <div className="contact-copy">
               <p className="eyebrow"><span /> We’re here to help</p>
               <h2>Let’s find the right<br /><span>care for your family.</span></h2>
               <p>Give us a call to talk through what you need. We’ll be happy to help.</p>
-              <a className="button button-primary" href="tel:+919602219998">
+              <div className="contact-details">
+                <a className="detail-item" href={businessMapUrl} target="_blank" rel="noopener noreferrer">
+                  <span className="detail-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none">
+                      <path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" />
+                      <circle cx="12" cy="10" r="2.5" stroke="currentColor" strokeWidth="1.7" />
+                    </svg>
+                  </span>
+                  <div>
+                    <strong>Visit us</strong>
+                    <address>
+                      Shop No. 3, AMRC Hospital<br />
+                      Kiran Path, <strong>Mansarovar</strong><br />
+                      <strong>Jaipur</strong>, Rajasthan
+                    </address>
+                  </div>
+                </a>
+              </div>
+              <a className="button button-primary home-contact-call" href="tel:+919602219998">
                 Call 96022 19998
                 <span className="contact-cta-icon" aria-hidden="true">
                   <svg viewBox="0 0 24 24" fill="none">
@@ -314,30 +335,18 @@ export default function Home() {
                 </span>
               </a>
             </div>
-            <div className="contact-details">
-              <div className="detail-item">
-                <span className="detail-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none">
-                    <path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" />
-                    <circle cx="12" cy="10" r="2.5" stroke="currentColor" strokeWidth="1.7" />
-                  </svg>
-                </span>
-                <div>
-                  <strong>Visit us</strong>
-                  <address>Shop No. 3, AMRC Hospital<br />Kiran Path, Mansarovar<br />Jaipur, Rajasthan</address>
-                </div>
-              </div>
-              <div className="detail-item">
-                <span className="detail-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none">
-                    <path d="M7.2 3.5h2.1l1.2 4.2-1.7 1.7a15 15 0 0 0 5.8 5.8l1.7-1.7 4.2 1.2v2.1a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 5.2 5.7a2 2 0 0 1 2-2.2Z" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
-                  </svg>
-                </span>
-                <div>
-                  <strong>Call our team</strong>
-                  <a href="tel:+919602219998">+91 96022 19998</a>
-                </div>
-              </div>
+            <div className="contact-map">
+              <iframe
+                title="Best Nursing Home Care location on Google Maps"
+                src="https://maps.google.com/maps?width=600&height=400&hl=en&q=26.8678863,75.7583929&t=&z=17&ie=UTF8&iwloc=B&output=embed"
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                allowFullScreen
+              />
+              <a className="contact-map-link" href={businessMapUrl} target="_blank" rel="noopener noreferrer">
+                Open in Google Maps
+                <span aria-hidden="true">↗</span>
+              </a>
             </div>
           </div>
         </section>

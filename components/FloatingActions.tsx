@@ -1,3 +1,6 @@
+const businessMapUrl =
+  "https://www.google.com/maps/place/Best+Nursing+Home+Care/@26.8678863,75.7583929,17z/data=!3m1!1e1!4m6!3m5!1s0x396db5f8315b6a07:0xf3401599f90f15ca!8m2!3d26.8678863!4d75.7583929";
+
 export default function FloatingActions() {
   return (
     <nav className="floating-actions" aria-label="Quick links">
@@ -15,11 +18,11 @@ export default function FloatingActions() {
       </a>
       <a
         className="floating-action floating-location"
-        href="https://www.google.com/maps/place/Best+Nursing+Home+Care/@26.8678863,75.7583929,17z/data=!3m1!1e1!4m6!3m5!1s0x396db5f8315b6a07:0xf3401599f90f15ca!8m2!3d26.8678863!4d75.7583929"
+        href={businessMapUrl}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Open our location in Google Maps"
-        title="Location"
+        aria-label="Get directions to Best Nursing Home Care in Google Maps"
+        title="Get directions"
       >
         <svg viewBox="0 0 24 24" aria-hidden="true">
           <path d="M12 1.5A8.5 8.5 0 0 0 3.5 10c0 5.2 8.5 12.5 8.5 12.5S20.5 15.2 20.5 10A8.5 8.5 0 0 0 12 1.5Z" fill="#4285F4" />
