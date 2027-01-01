@@ -2,10 +2,11 @@
 
 import Image from "next/image";
 import { useRef, useState } from "react";
+import { BUSINESS_MAP_URL } from "../app/seo-config";
 import logo from "../assets/logo/BNHC_logo.png";
 
 const links = [
-  { href: "/#services", label: "Services" },
+  { href: "/services", label: "Services" },
   { href: "/about", label: "About Us" },
   { href: "/contact", label: "Contact Us" },
 ];
@@ -101,7 +102,7 @@ export default function SiteHeader() {
           <span>+91 96022 19998</span>
         </a>
         <a
-          href="https://www.google.com/maps/place/Best+Nursing+Home+Care/@26.8678863,75.7583929,17z/data=!3m1!1e1!4m6!3m5!1s0x396db5f8315b6a07:0xf3401599f90f15ca!8m2!3d26.8678863!4d75.7583929"
+          href={BUSINESS_MAP_URL}
           target="_blank"
           rel="noreferrer"
         >

@@ -1,5 +1,6 @@
 import Image from "next/image";
 import logo from "../assets/logo/BNHC_logo.png";
+import { BUSINESS_MAP_URL } from "../app/seo-config";
 import { services } from "../app/services-data";
 
 const exploreLinks = [
@@ -7,9 +8,6 @@ const exploreLinks = [
   { href: "/about", label: "About Us" },
   { href: "/contact", label: "Contact Us" },
 ];
-
-const mapUrl =
-  "https://www.google.com/maps/place/Best+Nursing+Home+Care/@26.8678863,75.7583929,17z/data=!3m1!1e1!4m6!3m5!1s0x396db5f8315b6a07:0xf3401599f90f15ca!8m2!3d26.8678863!4d75.7583929";
 
 export default function SiteFooter() {
   return (
@@ -53,7 +51,7 @@ export default function SiteFooter() {
             <div className="footer-brand-details">
               <a
                 className="footer-info-row"
-                href={mapUrl}
+                href={BUSINESS_MAP_URL}
                 target="_blank"
                 rel="noopener noreferrer"
               >

@@ -20,6 +20,15 @@ export const metadata: Metadata = {
   title: "Home Care Services",
   description:
     "Explore home nursing, doctor visits, 24-hour nursing staff, caregiver support, physiotherapy, diagnostics, and other home-care services in Mansarovar, Jaipur.",
+  keywords: [
+    "home nursing services Jaipur",
+    "nursing staff at home Jaipur",
+    "doctor home visits Jaipur",
+    "caregiver and GDA support Jaipur",
+    "physiotherapy at home Jaipur",
+    "medical equipment options Jaipur",
+    "diagnostics and blood tests at home Jaipur",
+  ],
   alternates: {
     canonical: "/services",
   },

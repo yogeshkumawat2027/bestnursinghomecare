@@ -7,6 +7,11 @@ export const metadata: Metadata = {
   title: "About Us",
   description:
     "Meet Best Nursing Home Care and director Vijendra Gurjar. Learn about home nursing and family care services in Mansarovar, Jaipur.",
+  keywords: [
+    "about Best Nursing Home Care",
+    "home nursing care Mansarovar Jaipur",
+    "home healthcare team Jaipur",
+  ],
   alternates: {
     canonical: "/about",
   },

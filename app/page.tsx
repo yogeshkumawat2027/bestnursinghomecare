@@ -6,6 +6,7 @@ import {
   BUSINESS_ADDRESS,
   BUSINESS_MAP_URL,
   BUSINESS_PHONE,
+  BUSINESS_PHONE_TEL,
   SITE_NAME,
   SITE_URL,
 } from "./seo-config";
@@ -161,7 +162,7 @@ export default function Home() {
         name: SITE_NAME,
         url: SITE_URL,
         image: `${SITE_URL}/nursing_care_at_home.jpg`,
-        telephone: BUSINESS_PHONE,
+        telephone: BUSINESS_PHONE_TEL,
         address: {
           "@type": "PostalAddress",
           ...BUSINESS_ADDRESS,

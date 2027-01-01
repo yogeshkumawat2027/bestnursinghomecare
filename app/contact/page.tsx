@@ -7,6 +7,12 @@ export const metadata: Metadata = {
   title: "Contact Us in Jaipur",
   description:
     "Contact Best Nursing Home Care in Mansarovar, Jaipur. Call +91 96022 19998 to ask about home nursing and care services.",
+  keywords: [
+    "contact Best Nursing Home Care",
+    "home nursing contact Jaipur",
+    "home care Mansarovar Jaipur",
+    "nursing care phone number Jaipur",
+  ],
   alternates: {
     canonical: "/contact",
   },
