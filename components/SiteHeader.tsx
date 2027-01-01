@@ -7,6 +7,7 @@ import logo from "../assets/logo/BNHC_logo.png";
 const links = [
   { href: "/#services", label: "Services" },
   { href: "/about", label: "About Us" },
+  { href: "/contact", label: "Contact Us" },
 ];
 
 function WhatsAppIcon() {
