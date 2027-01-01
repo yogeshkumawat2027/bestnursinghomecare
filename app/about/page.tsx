@@ -63,7 +63,7 @@ export default function AboutPage() {
       <main className="about-page">
         <section className="about-page-hero section-shell">
           <div className="about-page-hero-copy">
-            <p className="eyebrow"><span /> About Best Nursing Home Care</p>
+            <p className="eyebrow">About Best Nursing Home Care</p>
             <h1>Home care that starts with listening.</h1>
             <p>
               Best Nursing Home Care helps families in Mansarovar, Jaipur
@@ -103,7 +103,7 @@ export default function AboutPage() {
               />
             </div>
             <div className="about-director-copy">
-              <p className="eyebrow"><span /> Our Director</p>
+              <p className="eyebrow">Our Director</p>
               <h2>Vijendra Gurjar</h2>
               <p className="about-director-role">Director, Best Nursing Home Care</p>
               <p className="about-director-experience">
@@ -121,7 +121,7 @@ export default function AboutPage() {
 
         <section className="about-care-section section-shell">
           <div className="about-care-heading">
-            <p className="eyebrow"><span /> How we support families</p>
+            <p className="eyebrow">How we support families</p>
             <h2>Home-care options, brought together.</h2>
             <p>
               We help families explore a range of services in Mansarovar,

@@ -122,7 +122,7 @@ export const services = [
       "Coordinate arrangements for home-based convenience",
       "Confirm service details and availability when you call",
     ],
-    image: "/diagnostic.jfif",
+    image: "/diagnostic.jpg",
     category: "Health checks",
   },
   {
@@ -164,7 +164,7 @@ export const services = [
       "Review staffing and equipment requirements",
       "Coordinate plans with the treating clinician",
     ],
-    image: "/icu_staff.jfif",
+    image: "/icu_staff.jpg",
     category: "Specialized care",
   },
 ] as const;

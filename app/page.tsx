@@ -25,7 +25,7 @@ const equipmentItems = [
   {
     name: "Wheelchairs",
     description: "Mobility support to help make moving around easier and safer.",
-    image: "/equipments/wheelchairs.jfif",
+    image: "/equipments/wheelchairs.jpg",
   },
   {
     name: "Patient Monitor",
@@ -35,7 +35,7 @@ const equipmentItems = [
   {
     name: "Oxygen Cylinder",
     description: "Respiratory equipment options for home care. Confirm suitability with your clinician.",
-    image: "/equipments/oxygen_cylender.jfif",
+    image: "/equipments/oxygen_cylinder.jpg",
   },
   {
     name: "Oxygen Concentrator",
@@ -65,12 +65,12 @@ const equipmentItems = [
   {
     name: "Philips BiPAP",
     description: "Respiratory equipment options for home care. Confirm suitability with your clinician.",
-    image: "/equipments/Philips BiPAP.jfif",
+    image: "/equipments/philips_bipap.jpg",
   },
   {
     name: "Ventilator",
     description: "Ask our team about availability and rental arrangements.",
-    image: "/equipments/Ventilator.jfif",
+    image: "/equipments/ventilator.jpg",
   },
   {
     name: "Nebulizers",
@@ -80,12 +80,12 @@ const equipmentItems = [
   {
     name: "Patient Walkers",
     description: "Walking aids to support steadier movement around the home.",
-    image: "/equipments/Patient Walkers.jfif",
+    image: "/equipments/patient_walkers.jpg",
   },
   {
     name: "Commode Chairs",
     description: "Convenient bedside seating options for everyday care.",
-    image: "/equipments/Commode Chairs.jfif",
+    image: "/equipments/commode_chairs.jpg",
   },
 ] as const;
 
@@ -363,7 +363,6 @@ export default function Home() {
 
         <section className="faq-section section-shell" aria-labelledby="faq-title">
           <div className="faq-heading">
-            <p className="eyebrow"><span /> Quick answers</p>
             <h2 id="faq-title">Frequently asked questions</h2>
             <p>
               Answers about home nursing, equipment, and care services in
@@ -383,7 +382,7 @@ export default function Home() {
         <section className="contact-section section-shell" id="contact">
           <div className="contact-card home-contact-card reveal">
             <div className="contact-copy">
-              <p className="eyebrow"><span /> We’re here to help</p>
+              <p className="eyebrow">We’re here to help</p>
               <h2>Let’s find the right<br /><span>care for your family.</span></h2>
               <p>Give us a call to talk through what you need. We’ll be happy to help.</p>
               <div className="contact-details">

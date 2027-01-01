@@ -1,4 +1,4 @@
-export const SITE_URL = "https://bestnursinghomecare.com";
+export const SITE_URL = "https://www.bestnursinghomecare.com";
 export const SITE_NAME = "Best Nursing Home Care";
 export const SOCIAL_PREVIEW_IMAGE = {
   url: "/nursing_care_at_home.jpg",
