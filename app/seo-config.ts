@@ -1,5 +1,11 @@
 export const SITE_URL = "https://bestnursinghomecare.com";
 export const SITE_NAME = "Best Nursing Home Care";
+export const SOCIAL_PREVIEW_IMAGE = {
+  url: "/nursing_care_at_home.jpg",
+  width: 2560,
+  height: 1708,
+  alt: "Home nursing care provided by Best Nursing Home Care in Jaipur",
+};
 export const BUSINESS_PHONE = "+91 96022 19998";
 export const BUSINESS_PHONE_TEL = "+919602219998";
 export const BUSINESS_MAP_URL =

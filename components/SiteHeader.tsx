@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useRef, useState } from "react";
 import { BUSINESS_MAP_URL } from "../app/seo-config";
 import logo from "../assets/logo/BNHC_logo.png";
@@ -31,12 +32,12 @@ export default function SiteHeader() {
     <header className="site-header">
       <div className="header-inner">
         <div className="brand">
-          <a className="brand-home" href="/#home" aria-label="Best Nursing Home Care home">
+          <Link className="brand-home" href="/#home" aria-label="Best Nursing Home Care home">
             <Image src={logo} alt="" width={42} height={42} priority />
             <span className="brand-name">
               <span className="brand-title">BEST NURSING HOME CARE</span>
             </span>
-          </a>
+          </Link>
         </div>
         <nav
           className={`main-nav${menuOpen ? " is-open" : ""}`}
@@ -50,9 +51,9 @@ export default function SiteHeader() {
           }}
         >
           {links.map((link) => (
-            <a href={link.href} key={link.href} onClick={closeMenu}>
+            <Link href={link.href} key={link.href} onClick={closeMenu}>
               {link.label}
-            </a>
+            </Link>
           ))}
           <a
             className="mobile-menu-contact"

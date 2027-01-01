@@ -3,7 +3,12 @@ import { Inter } from "next/font/google";
 import logo from "../assets/logo/BNHC_logo.png";
 import FloatingActions from "../components/FloatingActions";
 import SiteFooter from "../components/SiteFooter";
-import { SEO_KEYWORDS, SITE_NAME, SITE_URL } from "./seo-config";
+import {
+  SEO_KEYWORDS,
+  SITE_NAME,
+  SITE_URL,
+  SOCIAL_PREVIEW_IMAGE,
+} from "./seo-config";
 import "./globals.css";
 
 const inter = Inter({
@@ -48,12 +53,14 @@ export const metadata: Metadata = {
     locale: "en_IN",
     siteName: SITE_NAME,
     url: "/",
+    images: [SOCIAL_PREVIEW_IMAGE],
   },
   twitter: {
     card: "summary",
     title: "Home Nursing Care in Jaipur | Best Nursing Home Care",
     description:
       "Home nursing, doctor visits, and care support for families in Mansarovar, Jaipur.",
+    images: [SOCIAL_PREVIEW_IMAGE.url],
   },
 };
 

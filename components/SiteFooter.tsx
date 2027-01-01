@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import logo from "../assets/logo/BNHC_logo.png";
 import { BUSINESS_MAP_URL } from "../app/seo-config";
 import { services } from "../app/services-data";
@@ -15,10 +16,10 @@ export default function SiteFooter() {
       <div className="footer-inner">
         <div className="footer-main">
           <div className="footer-brand-block">
-            <a className="brand footer-brand" href="/#home" aria-label="Best Nursing Home Care home">
+            <Link className="brand footer-brand" href="/#home" aria-label="Best Nursing Home Care home">
               <Image src={logo} alt="" width={48} height={48} />
               <span className="brand-name">BEST NURSING HOME CARE</span>
-            </a>
+            </Link>
             <div className="footer-social" role="group" aria-label="Social channels">
               <span className="footer-social-icon" role="img" aria-label="Facebook" title="Facebook">
                 <svg viewBox="0 0 24 24" fill="currentColor">
@@ -78,9 +79,9 @@ export default function SiteFooter() {
             <h2 className="footer-heading">Our services</h2>
             <div className="footer-services-list">
               {services.map((service) => (
-                <a href={`/services#service-${service.id}`} key={service.id}>
+                <Link href={`/services#service-${service.id}`} key={service.id}>
                   {service.title}
-                </a>
+                </Link>
               ))}
             </div>
           </nav>
@@ -88,7 +89,7 @@ export default function SiteFooter() {
           <nav className="footer-links" aria-label="Explore">
             <h2 className="footer-heading">Explore</h2>
             {exploreLinks.map((link) => (
-              <a href={link.href} key={link.href}>{link.label}</a>
+              <Link href={link.href} key={link.href}>{link.label}</Link>
             ))}
           </nav>
         </div>

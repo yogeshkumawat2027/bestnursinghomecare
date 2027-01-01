@@ -5,7 +5,6 @@ import SiteHeader from "../components/SiteHeader";
 import {
   BUSINESS_ADDRESS,
   BUSINESS_MAP_URL,
-  BUSINESS_PHONE,
   BUSINESS_PHONE_TEL,
   SITE_NAME,
   SITE_URL,

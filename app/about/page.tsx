@@ -1,7 +1,11 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import SiteHeader from "../../components/SiteHeader";
-import { BUSINESS_MAP_URL, SITE_NAME } from "../seo-config";
+import {
+  BUSINESS_MAP_URL,
+  SITE_NAME,
+  SOCIAL_PREVIEW_IMAGE,
+} from "../seo-config";
 
 export const metadata: Metadata = {
   title: "About Us",
@@ -23,12 +27,14 @@ export const metadata: Metadata = {
     locale: "en_IN",
     siteName: SITE_NAME,
     url: "/about",
+    images: [SOCIAL_PREVIEW_IMAGE],
   },
   twitter: {
     card: "summary",
     title: "About Best Nursing Home Care in Jaipur",
     description:
       "Meet our director and learn about home nursing and family care services in Mansarovar, Jaipur.",
+    images: [SOCIAL_PREVIEW_IMAGE.url],
   },
 };
 

@@ -1,7 +1,11 @@
 import type { Metadata } from "next";
 import ContactHero from "../../components/ContactHero";
 import SiteHeader from "../../components/SiteHeader";
-import { BUSINESS_MAP_URL, SITE_NAME } from "../seo-config";
+import {
+  BUSINESS_MAP_URL,
+  SITE_NAME,
+  SOCIAL_PREVIEW_IMAGE,
+} from "../seo-config";
 
 export const metadata: Metadata = {
   title: "Contact Us in Jaipur",
@@ -24,12 +28,14 @@ export const metadata: Metadata = {
     locale: "en_IN",
     siteName: SITE_NAME,
     url: "/contact",
+    images: [SOCIAL_PREVIEW_IMAGE],
   },
   twitter: {
     card: "summary",
     title: "Contact Best Nursing Home Care in Jaipur",
     description:
       "Call or message our team to discuss home nursing and family care services in Mansarovar, Jaipur.",
+    images: [SOCIAL_PREVIEW_IMAGE.url],
   },
 };
 
