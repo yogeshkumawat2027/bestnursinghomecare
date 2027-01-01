@@ -256,10 +256,6 @@ export default function Home() {
           <div className="services-inner section-shell">
             <div className="section-heading services-heading reveal">
               <h2>Home Nursing &amp; Care Services in Jaipur</h2>
-              <p>
-                Explore nursing, doctor visits, caregiving, therapy, diagnostics,
-                equipment, and transport support for care at home.
-              </p>
             </div>
             <div className="services-grid">
               {services.map((service) => (
