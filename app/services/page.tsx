@@ -13,12 +13,31 @@ import NursingCareAnimation from "../../animations/nursing_care/NursingCareAnima
 import OldAgeCareAnimation from "../../animations/old_age_care/OldAgeCareAnimation";
 import PhysioAnimation from "../../animations/physiotherapy/PhysioAnimation";
 import SiteHeader from "../../components/SiteHeader";
+import { SITE_NAME } from "../seo-config";
 import { services } from "../services-data";
 
 export const metadata: Metadata = {
-  title: "Our Services | Best Nursing Home Care",
+  title: "Home Care Services",
   description:
-    "Explore home nursing, doctor visits, caregivers, physiotherapy, and home-care services in Mansarovar, Jaipur.",
+    "Explore home nursing, doctor visits, 24-hour nursing staff, caregiver support, physiotherapy, diagnostics, and other home-care services in Mansarovar, Jaipur.",
+  alternates: {
+    canonical: "/services",
+  },
+  openGraph: {
+    title: "Home Care Services in Jaipur | Best Nursing Home Care",
+    description:
+      "Explore home nursing, doctor visits, caregiver support, physiotherapy, diagnostics, and other home-care services in Mansarovar, Jaipur.",
+    type: "website",
+    locale: "en_IN",
+    siteName: SITE_NAME,
+    url: "/services",
+  },
+  twitter: {
+    card: "summary",
+    title: "Home Care Services in Jaipur | Best Nursing Home Care",
+    description:
+      "Explore home nursing, doctor visits, caregiver support, physiotherapy, diagnostics, and other home-care services in Mansarovar, Jaipur.",
+  },
 };
 
 const servicePageOrder = [

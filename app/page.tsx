@@ -2,86 +2,90 @@ import Image from "next/image";
 import HomeCareScene from "../animations/hero/HomeCareScene";
 import CareScene from "../animations/section3/CareScene";
 import SiteHeader from "../components/SiteHeader";
+import {
+  BUSINESS_ADDRESS,
+  BUSINESS_MAP_URL,
+  BUSINESS_PHONE,
+  SITE_NAME,
+  SITE_URL,
+} from "./seo-config";
 import { services } from "./services-data";
-
-const businessMapUrl =
-  "https://www.google.com/maps/place/Best+Nursing+Home+Care/@26.8678863,75.7583929,17z/data=!3m1!1e1!4m6!3m5!1s0x396db5f8315b6a07:0xf3401599f90f15ca!8m2!3d26.8678863!4d75.7583929";
 
 const equipmentItems = [
   {
     name: "ICU Bed",
     description: "Ask our team about availability and rental arrangements.",
-    image: "photo-1516549655169-df83a0774514",
+    image: "/equipments/icu_bed.jpg",
   },
   {
     name: "Manual Bed",
     description: "Ask our team about availability and rental arrangements.",
-    image: "photo-1516549655169-df83a0774514",
+    image: "/equipments/mannual_bed.jpg",
   },
   {
     name: "Wheelchairs",
     description: "Mobility support to help make moving around easier and safer.",
-    image: "photo-1584515933487-779824d29309",
+    image: "/equipments/wheelchairs.jfif",
   },
   {
     name: "Patient Monitor",
     description: "Ask our team about availability and rental arrangements.",
-    image: "photo-1579684385127-1ef15d508118",
+    image: "/equipments/patient_monitor.jpg",
   },
   {
     name: "Oxygen Cylinder",
     description: "Respiratory equipment options for home care. Confirm suitability with your clinician.",
-    image: "photo-1584982751601-97dcc096659c",
+    image: "/equipments/oxygen_cylender.jfif",
   },
   {
     name: "Oxygen Concentrator",
     description: "Home oxygen equipment options for care plans recommended by a clinician.",
-    image: "photo-1584982751601-97dcc096659c",
+    image: "/equipments/oxygen_concentratation.jpg",
   },
   {
     name: "Chiranjeev Pump",
     description: "Ask our team about availability and rental arrangements.",
-    image: "photo-1584982751601-97dcc096659c",
+    image: null,
   },
   {
     name: "Suction Machine",
     description: "Clinical suction equipment options for home-care needs.",
-    image: "photo-1583912267550-dc5aa5b4e3c1",
+    image: "/equipments/Electric-suction.png",
   },
   {
     name: "BMC BiPAP",
     description: "Respiratory equipment options for home care. Confirm suitability with your clinician.",
-    image: "photo-1584982751601-97dcc096659c",
+    image: "/equipments/bmc_bipap.webp",
   },
   {
     name: "ResMed BiPAP",
     description: "Respiratory equipment options for home care. Confirm suitability with your clinician.",
-    image: "photo-1584982751601-97dcc096659c",
+    image: "/equipments/resmed_bipap.jpg",
   },
   {
     name: "Philips BiPAP",
     description: "Respiratory equipment options for home care. Confirm suitability with your clinician.",
-    image: "photo-1584982751601-97dcc096659c",
+    image: "/equipments/Philips BiPAP.jfif",
   },
   {
     name: "Ventilator",
     description: "Ask our team about availability and rental arrangements.",
-    image: "photo-1579684385127-1ef15d508118",
+    image: "/equipments/Ventilator.jfif",
   },
   {
     name: "Nebulizers",
     description: "Compact respiratory equipment options for home use.",
-    image: "photo-1584515933487-779824d29309",
+    image: "/equipments/Nebulizers.jpg",
   },
   {
     name: "Patient Walkers",
     description: "Walking aids to support steadier movement around the home.",
-    image: "photo-1576091160399-112ba8d25d1d",
+    image: "/equipments/Patient Walkers.jfif",
   },
   {
     name: "Commode Chairs",
     description: "Convenient bedside seating options for everyday care.",
-    image: "photo-1516549655169-df83a0774514",
+    image: "/equipments/Commode Chairs.jfif",
   },
 ] as const;
 
@@ -112,43 +116,90 @@ const galleryItems = [
   },
 ] as const;
 
-const serviceTypes = [
-  "Doctor on-call visits",
-  "Home nursing care",
-  "12 / 24-hour nursing staff",
-  "Caretaker and GDA support",
-  "Old-age care at home",
-  "Baby care at home",
-  "Physiotherapy",
-  "Medical equipment rent and sale",
-  "Diagnostics",
-  "Blood tests",
-  "Ambulance service",
-  "ICU staff and care at home",
-];
+const faqItems = [
+  {
+    question: "What home-care services are available in Jaipur?",
+    answer:
+      "Best Nursing Home Care helps families explore home nursing, doctor visits, 24-hour nursing staff, caregiver and GDA support, old-age care, baby care, physiotherapy, medical equipment, diagnostics, blood tests, ambulance transport, and ICU staff and care at home.",
+  },
+  {
+    question: "How do I arrange home nursing care in Mansarovar?",
+    answer:
+      "Call +91 96022 19998 and tell our team what support you are looking for. We can discuss service details, scheduling, and current availability.",
+  },
+  {
+    question: "Can I rent or purchase medical equipment?",
+    answer:
+      "Our team can discuss medical equipment options for rent or purchase. Availability depends on the item; ask your clinician about what is suitable for the patient.",
+  },
+  {
+    question: "Can you arrange blood tests at home?",
+    answer:
+      "Contact us with the prescribed test details to discuss home sample collection and current availability in Mansarovar, Jaipur.",
+  },
+  {
+    question: "Where is Best Nursing Home Care located?",
+    answer:
+      "Visit us at Shop No. 3, AMRC Hospital, Kiran Path, Mansarovar, Jaipur, Rajasthan.",
+  },
+] as const;
 
 export default function Home() {
-  const business = {
+  const structuredData = {
     "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    name: "Best Nursing Home Care",
-    telephone: "+91-9602219998",
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: "Shop No. 3, AMRC Hospital, Kiran Path, Mansarovar",
-      addressLocality: "Jaipur",
-      addressRegion: "Rajasthan",
-      addressCountry: "IN",
-    },
-    areaServed: "Jaipur",
-    serviceType: serviceTypes,
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": `${SITE_URL}/#website`,
+        url: SITE_URL,
+        name: SITE_NAME,
+        inLanguage: "en-IN",
+      },
+      {
+        "@type": "MedicalBusiness",
+        "@id": `${SITE_URL}/#business`,
+        name: SITE_NAME,
+        url: SITE_URL,
+        image: `${SITE_URL}/nursing_care_at_home.jpg`,
+        telephone: BUSINESS_PHONE,
+        address: {
+          "@type": "PostalAddress",
+          ...BUSINESS_ADDRESS,
+        },
+        geo: {
+          "@type": "GeoCoordinates",
+          latitude: 26.8678863,
+          longitude: 75.7583929,
+        },
+        hasMap: BUSINESS_MAP_URL,
+        areaServed: {
+          "@type": "City",
+          name: "Jaipur",
+        },
+        description:
+          "Home nursing, doctor visits, caregiver support, and related home-care services in Mansarovar, Jaipur.",
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity: faqItems.map((item) => ({
+          "@type": "Question",
+          name: item.question,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: item.answer,
+          },
+        })),
+      },
+    ],
   };
 
   return (
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(business) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(structuredData).replace(/</g, "\\u003c"),
+        }}
       />
       <SiteHeader />
       <main id="home">
@@ -161,7 +212,7 @@ export default function Home() {
                 <span className="hero-title-line hero-title-accent">Closer to home.</span>
               </h1>
               <p className="hero-description">
-                Compassionate home nursing and personal care for families across Jaipur.
+                Compassionate home nursing and personal care for families in Mansarovar, Jaipur.
               </p>
               <div className="hero-actions">
                 <a className="button button-primary hero-call" href="tel:+919602219998">
@@ -204,7 +255,11 @@ export default function Home() {
         <section className="services-section" id="services">
           <div className="services-inner section-shell">
             <div className="section-heading services-heading reveal">
-              <h2>Nursing Services We Provide</h2>
+              <h2>Home Nursing &amp; Care Services in Jaipur</h2>
+              <p>
+                Explore nursing, doctor visits, caregiving, therapy, diagnostics,
+                equipment, and transport support for care at home.
+              </p>
             </div>
             <div className="services-grid">
               {services.map((service) => (
@@ -242,9 +297,9 @@ export default function Home() {
             <div className="about-copy reveal">
               <h2>Because home is<br />where healing begins.</h2>
               <p>
-                Finding care for someone you love can feel overwhelming. We’re here
-                to make it more personal, more comfortable, and a little easier for
-                the whole family.
+                Finding care for someone you love can feel overwhelming. Our team
+                helps families in Mansarovar, Jaipur explore personal, comfortable
+                support at home and understand the next steps.
               </p>
               <a className="button button-light" href="tel:+919602219998">
                 Let’s talk about care <span aria-hidden="true">↗</span>
@@ -255,20 +310,28 @@ export default function Home() {
 
         <section className="equipment-section section-shell" id="equipment">
           <div className="equipment-heading reveal">
-            <h2>Nursing Equipment <span>&amp; Machines</span></h2>
-            <p>Explore equipment options available for rent or purchase.</p>
+            <h2>Medical Equipment <span>&amp; Machines</span></h2>
+            <p>
+              Explore home-care equipment options in Jaipur. Ask us about rental
+              or purchase availability.
+            </p>
           </div>
           <div className="equipment-grid">
             {equipmentItems.map((item) => (
               <article className="equipment-card reveal" key={item.name}>
-                <div
-                  className="equipment-image"
-                  role="img"
-                  aria-label={item.name}
-                  style={{
-                    backgroundImage: `linear-gradient(180deg, rgb(13 44 43 / 0%) 40%, rgb(13 44 43 / 12%) 100%), url("https://images.unsplash.com/${item.image}?auto=format&fit=crop&w=800&q=80")`,
-                  }}
-                />
+                <div className={`equipment-image${item.image ? "" : " equipment-image-missing"}`}>
+                  {item.image ? (
+                    <Image
+                      src={item.image}
+                      alt={item.name}
+                      fill
+                      sizes="(max-width: 760px) 38vw, 20vw"
+                      className="equipment-image-photo"
+                    />
+                  ) : (
+                    <span>Image coming soon</span>
+                  )}
+                </div>
                 <div className="equipment-card-copy">
                   <h3>{item.name}</h3>
                   <p>{item.description}</p>
@@ -302,6 +365,25 @@ export default function Home() {
           </div>
         </section>
 
+        <section className="faq-section section-shell" aria-labelledby="faq-title">
+          <div className="faq-heading">
+            <p className="eyebrow"><span /> Quick answers</p>
+            <h2 id="faq-title">Frequently asked questions</h2>
+            <p>
+              Answers about home nursing, equipment, and care services in
+              Mansarovar, Jaipur.
+            </p>
+          </div>
+          <div className="faq-grid">
+            {faqItems.map((item) => (
+              <article className="faq-item" key={item.question}>
+                <h3>{item.question}</h3>
+                <p>{item.answer}</p>
+              </article>
+            ))}
+          </div>
+        </section>
+
         <section className="contact-section section-shell" id="contact">
           <div className="contact-card home-contact-card reveal">
             <div className="contact-copy">
@@ -309,7 +391,7 @@ export default function Home() {
               <h2>Let’s find the right<br /><span>care for your family.</span></h2>
               <p>Give us a call to talk through what you need. We’ll be happy to help.</p>
               <div className="contact-details">
-                <a className="detail-item" href={businessMapUrl} target="_blank" rel="noopener noreferrer">
+                <a className="detail-item" href={BUSINESS_MAP_URL} target="_blank" rel="noopener noreferrer">
                   <span className="detail-icon" aria-hidden="true">
                     <svg viewBox="0 0 24 24" fill="none">
                       <path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" />
@@ -343,7 +425,7 @@ export default function Home() {
                 referrerPolicy="no-referrer-when-downgrade"
                 allowFullScreen
               />
-              <a className="contact-map-link" href={businessMapUrl} target="_blank" rel="noopener noreferrer">
+              <a className="contact-map-link" href={BUSINESS_MAP_URL} target="_blank" rel="noopener noreferrer">
                 Open in Google Maps
                 <span aria-hidden="true">↗</span>
               </a>

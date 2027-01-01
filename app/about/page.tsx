@@ -1,11 +1,30 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import SiteHeader from "../../components/SiteHeader";
+import { BUSINESS_MAP_URL, SITE_NAME } from "../seo-config";
 
 export const metadata: Metadata = {
-  title: "About Us | Best Nursing Home Care",
+  title: "About Us",
   description:
-    "Learn about Best Nursing Home Care, our director Vijendra Gurjar, and home healthcare services for families in Mansarovar, Jaipur.",
+    "Meet Best Nursing Home Care and director Vijendra Gurjar. Learn about home nursing and family care services in Mansarovar, Jaipur.",
+  alternates: {
+    canonical: "/about",
+  },
+  openGraph: {
+    title: "About Best Nursing Home Care in Jaipur",
+    description:
+      "Meet our director and learn about home nursing and family care services in Mansarovar, Jaipur.",
+    type: "website",
+    locale: "en_IN",
+    siteName: SITE_NAME,
+    url: "/about",
+  },
+  twitter: {
+    card: "summary",
+    title: "About Best Nursing Home Care in Jaipur",
+    description:
+      "Meet our director and learn about home nursing and family care services in Mansarovar, Jaipur.",
+  },
 };
 
 const careAreas = [
@@ -123,7 +142,7 @@ export default function AboutPage() {
               </a>
               <a
                 className="about-contact-map"
-                href="https://www.google.com/maps/place/Best+Nursing+Home+Care/@26.8678863,75.7583929,17z/data=!3m1!1e1!4m6!3m5!1s0x396db5f8315b6a07:0xf3401599f90f15ca!8m2!3d26.8678863!4d75.7583929"
+                href={BUSINESS_MAP_URL}
                 target="_blank"
                 rel="noopener noreferrer"
               >

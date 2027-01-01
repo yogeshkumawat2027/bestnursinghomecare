@@ -1,15 +1,31 @@
 import type { Metadata } from "next";
 import ContactHero from "../../components/ContactHero";
 import SiteHeader from "../../components/SiteHeader";
+import { BUSINESS_MAP_URL, SITE_NAME } from "../seo-config";
 
 export const metadata: Metadata = {
-  title: "Contact Us | Best Nursing Home Care",
+  title: "Contact Us in Jaipur",
   description:
-    "Contact Best Nursing Home Care in Mansarovar, Jaipur. Call +91 96022 19998 to discuss home nursing and care services.",
+    "Contact Best Nursing Home Care in Mansarovar, Jaipur. Call +91 96022 19998 to ask about home nursing and care services.",
+  alternates: {
+    canonical: "/contact",
+  },
+  openGraph: {
+    title: "Contact Best Nursing Home Care in Jaipur",
+    description:
+      "Call or message Best Nursing Home Care to discuss home nursing and family care services in Mansarovar, Jaipur.",
+    type: "website",
+    locale: "en_IN",
+    siteName: SITE_NAME,
+    url: "/contact",
+  },
+  twitter: {
+    card: "summary",
+    title: "Contact Best Nursing Home Care in Jaipur",
+    description:
+      "Call or message our team to discuss home nursing and family care services in Mansarovar, Jaipur.",
+  },
 };
-
-const DIRECTIONS_URL =
-  "https://www.google.com/maps/place/Best+Nursing+Home+Care/@26.8678863,75.7583929,17z/data=!3m1!4b1!4m6!3m5!1s0x396db5f8315b6a07:0xf3401599f90f15ca!8m2!3d26.8678863!4d75.7583929!16s%2Fg%2F11_2pjwz2y?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D";
 
 const contacts = [
   {
@@ -39,7 +55,7 @@ const contacts = [
     text: "Find Best Nursing Home Care at AMRC Hospital.",
     detail: "Shop No. 3, AMRC Hospital, Kiran Path, Mansarovar, Jaipur",
     action: "Get directions",
-    href: DIRECTIONS_URL,
+    href: BUSINESS_MAP_URL,
     external: true,
     icon: (
       <>

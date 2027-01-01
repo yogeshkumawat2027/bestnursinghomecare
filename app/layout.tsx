@@ -3,6 +3,7 @@ import { Inter } from "next/font/google";
 import logo from "../assets/logo/BNHC_logo.png";
 import FloatingActions from "../components/FloatingActions";
 import SiteFooter from "../components/SiteFooter";
+import { SEO_KEYWORDS, SITE_NAME, SITE_URL } from "./seo-config";
 import "./globals.css";
 
 const inter = Inter({
@@ -11,29 +12,48 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Best Nursing Home Care | Home Healthcare in Jaipur",
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: "Home Nursing Care in Jaipur | Best Nursing Home Care",
+    template: "%s | Best Nursing Home Care Jaipur",
+  },
   description:
-    "Compassionate home nursing, doctor visits, caregivers, physiotherapy, and medical support in Jaipur. Call Best Nursing Home Care at 96022 19998.",
-  applicationName: "Best Nursing Home Care",
+    "Home nursing, doctor visits, 24-hour nursing staff, physiotherapy, and family care support in Mansarovar, Jaipur. Call +91 96022 19998.",
+  applicationName: SITE_NAME,
   icons: {
     icon: logo.src,
     shortcut: logo.src,
     apple: logo.src,
   },
-  keywords: [
-    "home nursing care Jaipur",
-    "nursing care at home in Mansarovar",
-    "doctor visit at home Jaipur",
-    "caregiver at home Jaipur",
-    "physiotherapy at home Jaipur",
-    "Best Nursing Home Care",
-  ],
+  keywords: SEO_KEYWORDS,
+  alternates: {
+    canonical: "/",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
   openGraph: {
-    title: "Best Nursing Home Care | Jaipur",
+    title: "Home Nursing Care in Jaipur | Best Nursing Home Care",
     description:
-      "Trusted home nursing and healthcare support for your family in Jaipur.",
+      "Home nursing, doctor visits, and care support for families in Mansarovar, Jaipur.",
     type: "website",
     locale: "en_IN",
+    siteName: SITE_NAME,
+    url: "/",
+  },
+  twitter: {
+    card: "summary",
+    title: "Home Nursing Care in Jaipur | Best Nursing Home Care",
+    description:
+      "Home nursing, doctor visits, and care support for families in Mansarovar, Jaipur.",
   },
 };
 
