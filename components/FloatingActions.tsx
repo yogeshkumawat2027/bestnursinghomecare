@@ -15,7 +15,7 @@ export default function FloatingActions() {
       </a>
       <a
         className="floating-action floating-location"
-        href="https://maps.google.com/?q=Shop+No.+3+AMRC+Hospital+Kiran+Path+Mansarovar+Jaipur"
+        href="https://www.google.com/maps/place/Best+Nursing+Home+Care/@26.8678863,75.7583929,17z/data=!3m1!1e1!4m6!3m5!1s0x396db5f8315b6a07:0xf3401599f90f15ca!8m2!3d26.8678863!4d75.7583929"
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Open our location in Google Maps"

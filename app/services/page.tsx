@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import RoundTheClockAnimation from "../../animations/24_hours_nursing/RoundTheClockAnimation";
 import BabyCareAnimation from "../../animations/baby_care/BabyCareAnimation";
@@ -13,7 +12,6 @@ import IcuCareAnimation from "../../animations/ICU_care/IcuCareAnimation";
 import NursingCareAnimation from "../../animations/nursing_care/NursingCareAnimation";
 import OldAgeCareAnimation from "../../animations/old_age_care/OldAgeCareAnimation";
 import PhysioAnimation from "../../animations/physiotherapy/PhysioAnimation";
-import logo from "../../assets/logo/BNHC_logo.png";
 import SiteHeader from "../../components/SiteHeader";
 import { services } from "../services-data";
 
@@ -165,16 +163,6 @@ export default function ServicesPage() {
           </div>
         </section>
       </main>
-      <footer className="site-footer">
-        <div className="footer-inner">
-          <a className="brand footer-brand" href="/#home" aria-label="Best Nursing Home Care home">
-            <Image src={logo} alt="" />
-            <span className="brand-name">BEST NURSING HOME CARE</span>
-          </a>
-          <p>Care, comfort, and compassion — right at home.</p>
-          <span className="copyright">Best Nursing Home Care · Jaipur</span>
-        </div>
-      </footer>
     </>
   );
 }

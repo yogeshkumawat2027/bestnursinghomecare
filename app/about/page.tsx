@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import logo from "../../assets/logo/BNHC_logo.png";
 import SiteHeader from "../../components/SiteHeader";
 
 export const metadata: Metadata = {
@@ -124,7 +123,7 @@ export default function AboutPage() {
               </a>
               <a
                 className="about-contact-map"
-                href="https://maps.google.com/?q=Shop+No.+3+AMRC+Hospital+Kiran+Path+Mansarovar+Jaipur"
+                href="https://www.google.com/maps/place/Best+Nursing+Home+Care/@26.8678863,75.7583929,17z/data=!3m1!1e1!4m6!3m5!1s0x396db5f8315b6a07:0xf3401599f90f15ca!8m2!3d26.8678863!4d75.7583929"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -134,16 +133,6 @@ export default function AboutPage() {
           </div>
         </section>
       </main>
-      <footer className="site-footer">
-        <div className="footer-inner">
-          <a className="brand footer-brand" href="/#home" aria-label="Best Nursing Home Care home">
-            <Image src={logo} alt="" />
-            <span className="brand-name">BEST NURSING HOME CARE</span>
-          </a>
-          <p>Care, comfort, and compassion — right at home.</p>
-          <span className="copyright">Best Nursing Home Care · Jaipur</span>
-        </div>
-      </footer>
     </>
   );
 }

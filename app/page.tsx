@@ -1,5 +1,4 @@
 import Image from "next/image";
-import logo from "../assets/logo/BNHC_logo.png";
 import HomeCareScene from "../animations/hero/HomeCareScene";
 import CareScene from "../animations/section3/CareScene";
 import SiteHeader from "../components/SiteHeader";
@@ -344,16 +343,6 @@ export default function Home() {
         </section>
       </main>
 
-      <footer className="site-footer">
-        <div className="footer-inner">
-          <a className="brand footer-brand" href="#home" aria-label="Best Nursing Home Care home">
-            <Image src={logo} alt="" />
-            <span className="brand-name">BEST NURSING HOME CARE</span>
-          </a>
-          <p>Care, comfort, and compassion — right at home.</p>
-          <span className="copyright">Best Nursing Home Care · Jaipur</span>
-        </div>
-      </footer>
     </>
   );
 }

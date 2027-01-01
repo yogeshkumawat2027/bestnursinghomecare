@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import logo from "../assets/logo/BNHC_logo.png";
 import FloatingActions from "../components/FloatingActions";
+import SiteFooter from "../components/SiteFooter";
 import "./globals.css";
 
 const inter = Inter({
@@ -41,6 +42,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="en" className={inter.variable}>
       <body>
         {children}
+        <SiteFooter />
         <FloatingActions />
       </body>
     </html>
