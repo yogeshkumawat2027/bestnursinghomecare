@@ -376,10 +376,10 @@ export default function Home() {
           </div>
           <div className="faq-grid">
             {faqItems.map((item) => (
-              <article className="faq-item" key={item.question}>
-                <h3>{item.question}</h3>
+              <details className="faq-item" key={item.question}>
+                <summary>{item.question}</summary>
                 <p>{item.answer}</p>
-              </article>
+              </details>
             ))}
           </div>
         </section>
